@@ -130,43 +130,6 @@ nav ul {
   background-color: #6e6d6d;
 }
 
-.post-list {
-  background-color: #05220b;
-  margin-top: 30px;
-  border-radius: 13px;
-}
-
-.post-list ul {
-  background-color: #1b4d1f;
-  border: #013611f5 solid 1px;
-  border-radius: 8px;
-}
-
-.post-list li {
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  background-color: #001a05;
-}
-
-.post-list h2 {
-  color: #cad6c9;
-  margin-bottom: 10px;
-}
-
-.post-list p {
-  color: #cad6c9;
-  margin-bottom: 10px;
-}
-
-.post-list button {
-  background-color: #08a802;
-  color: #ffffff;
-  padding: 5px 10px;
-  border: none;
-  cursor: pointer;
-}
-
 .admin-header {
   display: flex;
   width: 100%;
@@ -175,7 +138,9 @@ nav ul {
 }
 
 .post-list {
-  display: flex;
-  align-items: center;
   border-bottom: 1px solid #ccc;
+}
+
+.post-items {
+  display: flex;
 }
